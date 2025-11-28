@@ -1,0 +1,14 @@
+﻿  Counter.cpp
+C:\Users\aleks\A_1\колледж\sp_pr_9\Counter\Counter.cpp(9,22): warning C4312: приведение типов: преобразование из "int" в "HANDLE" большего размера
+C:\Users\aleks\A_1\колледж\sp_pr_9\Counter\Counter.cpp(21,4): error C2360: пропуск инициализации "suspendT" из-за метки "case"
+      C:\Users\aleks\A_1\колледж\sp_pr_9\Counter\Counter.cpp(19,11):
+       см. объявление "suspendT"
+  
+C:\Users\aleks\A_1\колледж\sp_pr_9\Counter\Counter.cpp(24,4): error C2360: пропуск инициализации "resumeT" из-за метки "case"
+      C:\Users\aleks\A_1\колледж\sp_pr_9\Counter\Counter.cpp(22,11):
+       см. объявление "resumeT"
+  
+C:\Users\aleks\A_1\колледж\sp_pr_9\Counter\Counter.cpp(24,4): error C2360: пропуск инициализации "suspendT" из-за метки "case"
+      C:\Users\aleks\A_1\колледж\sp_pr_9\Counter\Counter.cpp(19,11):
+       см. объявление "suspendT"
+  

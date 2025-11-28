@@ -1,0 +1,4 @@
+﻿  sp_pr_9.cpp
+C:\Users\aleks\A_1\колледж\sp_pr_9\sp_pr_9\sp_pr_9.cpp(49,10): warning C4311: приведение типов: усечение указателя из "HANDLE" в "int"
+C:\Users\aleks\A_1\колледж\sp_pr_9\sp_pr_9\sp_pr_9.cpp(49,10): warning C4302: приведение типов: усечение из "HANDLE" к "int"
+  sp_pr_9.vcxproj -> C:\Users\aleks\A_1\колледж\sp_pr_9\x64\Debug\sp_pr_9.exe
